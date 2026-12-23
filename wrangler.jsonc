@@ -1,0 +1,26 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "za-market-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-27",
+  "workers_dev": true,
+
+  "assets": {
+    "directory": "./mobile",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+
+  "vars": {
+    "MOBILE_ORIGINS": "https://localhost,capacitor://localhost"
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "za-auth",
+      "database_id": "e6da7d03-f81b-4a6d-9006-0125efe1e12d"
+    }
+  ]
+}

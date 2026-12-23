@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f8f8f3">
+    <meta name="description" content="Z-á liga clientes a serviços alimentares locais em Angola.">
+    <link rel="stylesheet" href="style.css">
+    <title>Z-á</title>
+</head>
+<body>
+    <header class="app-header">
+        <a class="brand" href="#" data-go-screen="home" aria-label="Z-á, início">Z-á<span>.</span></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">☾</button>
+    </header>
+
+    <main class="app-main">
+        <section class="app-screen" id="screen-home" data-app-screen="home">
+            <article class="home-hero">
+                <img src="assets/fresh-food.jpg" alt="Salada fresca preparada com vegetais, tomate e abacate">
+                <div class="home-hero-copy">
+                    <span class="eyebrow">Produtos locais · Angola</span>
+                    <h1>Comida boa,<br>perto de si.</h1>
+                    <p>Uma nova forma de descobrir e receber produtos e serviços alimentares locais.</p>
+                </div>
+                <span class="photo-credit">Fotografia real · Unsplash</span>
+            </article>
+
+            <div class="launch-status"><span class="status-dot"></span> A preparar o lançamento em Angola</div>
+
+            <section class="home-modules" aria-label="Áreas da aplicação">
+                <button class="module-card" type="button" data-go-screen="search">
+                    <span class="module-symbol" aria-hidden="true">⌕</span>
+                    <span><strong>Busca</strong><small>Descobrir perto de si</small></span>
+                    <span class="module-arrow" aria-hidden="true">›</span>
+                </button>
+                <button class="module-card" type="button" data-go-screen="delivery">
+                    <span class="module-symbol" aria-hidden="true">↗</span>
+                    <span><strong>Entregas</strong><small>Acompanhar encomendas</small></span>
+                    <span class="module-arrow" aria-hidden="true">›</span>
+                </button>
+                <button class="module-card" type="button" data-go-screen="health">
+                    <span class="module-symbol" aria-hidden="true">+</span>
+                    <span><strong>Z-á Saúde</strong><small>Informação alimentar</small></span>
+                    <span class="module-arrow" aria-hidden="true">›</span>
+                </button>
+            </section>
+
+            <p class="home-note">Os estabelecimentos e produtos serão apresentados quando os parceiros locais estiverem confirmados. Sem anúncios ou preços fictícios.</p>
+        </section>
+
+        <section class="app-screen" id="screen-search" data-app-screen="search" hidden>
+            <div class="screen-heading">
+                <span class="section-kicker">Descoberta local</span>
+                <h1>Busca</h1>
+                <p>Encontre restaurantes e estabelecimentos alimentares próximos.</p>
+            </div>
+            <div class="empty-card">
+                <span class="empty-symbol" aria-hidden="true">⌕</span>
+                <h2>Busca geográfica em preparação</h2>
+                <p>A localização só será pedida quando ativarmos a pesquisa GPS e explicarmos como será utilizada.</p>
+                <span class="small-status">Sem estabelecimentos confirmados para mostrar</span>
+            </div>
+        </section>
+
+        <section class="app-screen" id="screen-delivery" data-app-screen="delivery" hidden>
+            <div class="screen-heading">
+                <span class="section-kicker">Encomendas</span>
+                <h1>Entregas</h1>
+                <p>Acompanhe os pedidos e consulte o seu histórico.</p>
+            </div>
+            <div class="empty-card">
+                <span class="empty-symbol" aria-hidden="true">↗</span>
+                <h2>Não há encomendas ativas</h2>
+                <p>Quando as encomendas estiverem disponíveis, o estado e os detalhes da entrega aparecerão aqui.</p>
+            </div>
+        </section>
+
+        <section class="app-screen" id="screen-health" data-app-screen="health" hidden>
+            <div class="screen-heading">
+                <span class="section-kicker">Conteúdo educativo</span>
+                <h1>Z-á Saúde</h1>
+                <p>Informação geral para apoiar escolhas alimentares equilibradas.</p>
+            </div>
+            <div class="health-notice">
+                <strong>Biblioteca offline em preparação</strong>
+                <p>Estamos a preparar conteúdos e referências nutricionais verificáveis. Esta área não diagnostica nem substitui um profissional de saúde.</p>
+            </div>
+            <p class="offline-label"><span aria-hidden="true">●</span> A biblioteca ficará disponível sem internet.</p>
+        </section>
+
+        <section class="app-screen" id="screen-profile" data-app-screen="profile" hidden>
+            <div class="screen-heading">
+                <span class="section-kicker">A sua área privada</span>
+                <h1>Perfil</h1>
+                <p>Crie a sua conta para gerir os seus dados e preferências.</p>
+            </div>
+            <div class="account-card">
+                <div class="account-card-heading">
+                    <div>
+                        <span class="section-kicker">Conta Z-á</span>
+                        <h2 id="account-form-title">Criar conta</h2>
+                    </div>
+                    <span class="account-icon" aria-hidden="true">↗</span>
+                </div>
+                <form id="signup-form">
+                    <label for="full-name">Nome completo</label>
+                    <input id="full-name" name="name" type="text" autocomplete="name" placeholder="O seu nome" required>
+                    <label for="email">E-mail</label>
+                    <input id="email" name="email" type="email" autocomplete="email" placeholder="nome@exemplo.com" required>
+                    <label for="password">Palavra-passe</label>
+                    <input id="password" name="password" type="password" autocomplete="new-password" minlength="10" placeholder="Mínimo de 10 caracteres" required>
+                    <button class="primary-button" type="submit">Criar conta</button>
+                    <p class="form-help">A palavra-passe é protegida no servidor. Nunca guardamos números de cartão.</p>
+                    <button class="form-switch" type="button" data-show-form="login">Já tem conta? Iniciar sessão</button>
+                </form>
+                <form id="login-form" hidden>
+                    <label for="login-email">E-mail</label>
+                    <input id="login-email" name="email" type="email" autocomplete="email" placeholder="nome@exemplo.com" required>
+                    <label for="login-password">Palavra-passe</label>
+                    <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+                    <button class="primary-button" type="submit">Iniciar sessão</button>
+                    <button class="form-switch" type="button" data-show-form="signup">Ainda não tem conta? Criar conta</button>
+                </form>
+                <div id="signed-in-panel" hidden>
+                    <p class="signed-in-message">Sessão iniciada como <strong id="account-name"></strong></p>
+                    <p class="account-email" id="account-email"></p>
+                    <button class="secondary-button" id="logout-button" type="button">Terminar sessão</button>
+                </div>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="wallet-card">
+                <div>
+                    <span class="section-kicker">Pagamentos</span>
+                    <h2>Carteira digital</h2>
+                    <p>PayPal · Angola (AOA)</p>
+                </div>
+                <span class="small-status">A configurar</span>
+                <p class="wallet-note">A ligação ao PayPal será ativada após validar as credenciais e requisitos do serviço. Os dados do cartão ficam com o fornecedor de pagamento.</p>
+            </div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegação principal">
+        <button class="bottom-nav-item active" type="button" data-go-screen="home" aria-current="page"><span aria-hidden="true">⌂</span>Início</button>
+        <button class="bottom-nav-item" type="button" data-go-screen="search"><span aria-hidden="true">⌕</span>Busca</button>
+        <button class="bottom-nav-item" type="button" data-go-screen="delivery"><span aria-hidden="true">↗</span>Entregas</button>
+        <button class="bottom-nav-item" type="button" data-go-screen="health"><span aria-hidden="true">+</span>Saúde</button>
+        <button class="bottom-nav-item" type="button" data-go-screen="profile"><span aria-hidden="true">○</span>Perfil</button>
+    </nav>
+
+    <script src="app-config.js" defer></script>
+    <script src="app.js" defer></script>
+</body>
+</html>
